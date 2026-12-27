@@ -32,12 +32,12 @@ Response time refers to **initial engagement by a Stakater engineer**, not resol
 
 | Severity          | Standard (Business Hours) | Premium (24x7x365) |
 | ----------------- | ------------------------- | ------------------ |
-| **P1 – Critical** | 8 business hours          | 1 hour             |
+| **P1 – Critical** | 1 business hour           | 1 hour             |
 | **P2 – High**     | 12 business hours         | 2 hours            |
 | **P3 – Medium**   | 24 business hours         | 4 hours            |
 | **P4 – Low**      | 24 business hours         | 1 business day     |
 
-**Business Hours**: Monday–Friday, excluding public holidays.
+**Business Hours**: 07:00–15:00 UTC, Monday–Friday, excluding public holidays.
 
 Premium response targets apply 24x7x365.
 
